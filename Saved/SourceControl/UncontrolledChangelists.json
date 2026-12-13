@@ -1,0 +1,12 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"C:/Users/ethan/Documents/Unreal Projects/Light_02/Content/Fantastic_Dungeon_Pack/maps/map_dungeon_level_5_bossroom.umap"
+			]
+		}
+	]
+}
